@@ -1,3 +1,22 @@
+## Extra tasks
+
+These tasks are used in the primary tasks, but you can run them manually if you need to (hopefully you shouldn't need to)
+
+command | description
+------- | ------------
+`gulp clean` | deletes the `/build` and `/.dev` folders
+`gulp ship` | chains together `build`, `release`, `deploy` tasks
+`gulp scaffold` | creates folders/files based on the config
+`gulp scripts` | compiles javascript files into the build folder
+`gulp styles` | compiles sass files to css into the build folder
+`gulp templates` | compiles and minifies html files 
+`gulp fonts` | copies fonts from bower components into the build folder
+`gulp images` | copy images from bower components into dev folder
+`gulp images:build` | optimize images and put them in the build folder
+`gulp images:optimize` | optimizes images from source folder and into dev folder
+`gulp env` | creates a env.js file from a .env (dotenv) file
+`gulp vendor` | copies third party libs from the `/vendor` folder into dev folder
+`gulp misc` | copies extra folders/files in the source folder into build folder
 
 ## Features
 
